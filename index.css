@@ -1,0 +1,25 @@
+.center{
+    text-align: center;
+}
+table{
+    width: 100%;
+}
+.table{
+    background-color: white;
+}
+.obj{
+    background-color: gray;
+}
+.table-color{
+    background-color: aqua;
+}
+.obj1{
+    background-color: black;
+    color: white;
+}
+body{
+    background-color: lightgray;
+}
+footer{
+    text-align: center;
+}
